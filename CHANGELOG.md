@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 0.1.4 — 2026-12-02
+
+### Added
+
+- Russian and Chinese plugin-card metadata (`locale/ru.json`,
+  `locale/zh.json`): the Plugins page describes the plugin in those languages
+  instead of falling back to English.
+- A screenshot of the **Settings → Telegram** page in `assets/`, shipped in the
+  tarball and shown at the top of the README on GitHub and npm.
+
 ## 0.1.3 — 2026-11-24
 
 ### Changed

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Telegram 通知",
+    "description": "把完成的任务、错误、提问、计划审核和工具审批发到 Telegram，使用 Telegram 原生格式，并可直接在聊天里回答问题和审批。"
+  }
+}

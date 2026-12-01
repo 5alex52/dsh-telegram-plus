@@ -1,5 +1,12 @@
 # dsh-telegram-plus
 
+[![npm](https://img.shields.io/npm/v/dsh-telegram-plus?cacheSeconds=3600)](https://www.npmjs.com/package/dsh-telegram-plus)
+[![npm downloads](https://img.shields.io/npm/dm/dsh-telegram-plus?cacheSeconds=3600)](https://www.npmjs.com/package/dsh-telegram-plus)
+[![license](https://img.shields.io/github/license/5alex52/dsh-telegram-plus)](LICENSE)
+[![ci](https://github.com/5alex52/dsh-telegram-plus/actions/workflows/ci.yml/badge.svg)](https://github.com/5alex52/dsh-telegram-plus/actions/workflows/ci.yml)
+[![dsh](https://img.shields.io/badge/dsh-%3E%3D0.2.0--rc.1%20%3C0.3.0-4B5563)](https://github.com/deepseek-ai/deepseek-harness)
+[![Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com)
+
 Уведомления в Telegram для [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness),
 которые выглядят как обычные сообщения Telegram — и на которые можно **ответить
 прямо из чата**.
@@ -10,6 +17,8 @@
 Telegram и идёт дальше: вопрос агента или запрос подтверждения инструмента
 приходит сообщением с кнопками, а ваш тап (или ответ текстом) становится
 ответом для DSH.
+
+![Настройки Telegram: токен бота, chat id, ссылка на креды](assets/settings.png)
 
 ```
 ✅ my-project — Fix the CI pipeline

@@ -17,6 +17,7 @@
   },
   "files": [
     "assets",
+    "screenshots.json",
     "lib",
     "locale",
     "cordis.patch.yml",

@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+## 0.1.5 — 2026-12-14
+
+### Changed
+
+- **DSH 0.3 support.** `engines.dsh` is now `^0.3.0-rc.1`; the previous
+  `>=0.2.0-rc.1 <0.3.0-0` range made the plugin manager skip the bundle on
+  0.3.0-rc.1 with `incompatible-version`. Code is unchanged: `settings.section`,
+  `ctx.configForms`, `ctx.remote` and the `approval/request` /
+  `user-questions/request` events keep their shape.
+- DSH 0.2.x is no longer admitted by the range.
+
+### Removed
+
+- The unused `dsh.compatibility` manifest block. Nothing in DSH 0.3 reads it —
+  `engines.dsh` decides alone — and it still carried the old range, so it only
+  misled readers and release tooling.
+
+Verified on 0.3.0-rc.1: the bundle loads, the Settings section registers with its
+locale namespace, and the client module is requested by the shell.
+
 ## 0.1.4 — 2026-12-02
 
 ### Added

@@ -1,6 +1,6 @@
 {
   "name": "dsh-telegram-plus",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Telegram notifications for DeepSeek Harness with Telegram-native formatting, plus two-way answers to pending questions and tool approvals from the chat.",
   "icon": "./icon.svg",
   "type": "module",
@@ -34,7 +34,7 @@
   },
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+    "dsh": "^0.3.0-rc.1"
   },
   "keywords": [
     "deepseek-harness",
@@ -85,9 +85,6 @@
         "@deepseek-ai/dsh-api-remotes"
       ],
       "platform": "web"
-    },
-    "compatibility": {
-      "dsh": ">=0.2.0-rc.1 <0.3.0-0"
     }
   },
   "publishConfig": {

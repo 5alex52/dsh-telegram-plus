@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+## 0.1.6 — 2026-12-31
+
+### Changed
+
+- **DSH 0.4 support.** `engines.dsh` is now `^0.4.0-rc.2`; the previous
+  `^0.3.0-rc.1` range made the plugin manager skip the bundle on
+  0.4.0-rc.2 with `incompatible-version`.
+- The Settings page injects its credential Remote under the new associated
+  service key `remote:credentials` instead of `remote.credentials`
+  (Cordis 4.3 associated keys use `:`). Property access stays
+  `ctx.remote.credentials`; the migration keeps the page working once the
+  silent `.` compatibility layer is removed.
+- Settings, session events, and the question / approval waterfalls keep their
+  shapes in 0.4.
+- DSH 0.3.x is no longer admitted by the range.
+
+Verified on 0.4.0-rc.2: the bundle loads, the Settings section registers with its
+locale namespace, and the client module is requested by the shell.
+
 ## 0.1.5 — 2026-12-14
 
 ### Changed
